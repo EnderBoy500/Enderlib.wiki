@@ -38,7 +38,7 @@ Custom Attack Sound Effect:
 1. In The Custom Item Class Implement **CustomAttackSoundEffect**
 
 ```java
-public class ExampleWeapon extends Item implements CustomAttackSoundEffect{
+public class ExampleWeapon extends Item implements CustomAttackSoundEffect {
 ...
 }
 ```
