@@ -19,7 +19,7 @@ ${enderlib} is the version of the mod that would be specified in the _gradle.pro
 Step Two:
 In _gradle.properties_ write:
 ```properties 
-enderlib = {the wanted version from Modrinth}
+enderlib={the wanted version from Modrinth}
 ```
 
 ***
