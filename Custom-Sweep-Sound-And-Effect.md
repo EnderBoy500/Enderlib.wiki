@@ -24,8 +24,13 @@ public class ExampleWeapon extends Item implements CustomSweepingEffect {
 ```
 
 Notes: Make Sure The Particle In Mod Client Is As Following:
-```java 
-ParticleFactoryRegistry.getInstance().register(ExampleModParticleTypes.EXAMPLE_SWEEP, SweepAttackParticle.Factory::new);
+```java
+@Override
+public void onInitializeClient() {
+...
+    ParticleFactoryRegistry.getInstance().register(ExampleModParticleTypes.EXAMPLE_SWEEP, SweepAttackParticle.Factory::new);
+...
+}
 ```
 ***
 
