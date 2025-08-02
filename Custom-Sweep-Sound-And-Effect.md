@@ -10,6 +10,7 @@ public class ExampleWeapon extends Item implements CustomSweepingEffect {
 2. Implement The Method **spawnHitParticles** and fill the following
 
 ```java
+...
     @Override
     public void spawnHitParticles(PlayerEntity playerEntity) {
         double d = -MathHelper.sin(playerEntity.getYaw() * ((float) Math.PI / 180));
@@ -19,6 +20,7 @@ public class ExampleWeapon extends Item implements CustomSweepingEffect {
                     d, 0, e, 0);
         }
     }
+...
 ```
 
 Notes: Make Sure The Particle In Mod Client Is As Following:
@@ -39,7 +41,9 @@ public class ExampleWeapon extends Item implements CustomAttackSoundEffect{
 2. Implement The Method **playSoundEffect** and fill the following
 
 ```java
+...
     @Override
     public void playSoundEffect(PlayerEntity playerEntity) {
         playerEntity.playSound(ExampleModSoundEvents.EXAMPLE_SOUND, 10, 1);
     }
+...
