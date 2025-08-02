@@ -23,7 +23,7 @@ public class ExampleWeapon extends Item implements CustomSweepingEffect {
 ...
 ```
 
-Notes: Make Sure The Particle In Mod Client Is As Following:
+Notes: Make Sure The Particle Is Initialized In The Mod's Client Class Is As Following:
 ```java
 @Override
 public void onInitializeClient() {
