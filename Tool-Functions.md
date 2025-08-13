@@ -14,7 +14,6 @@ public class Example implements ModInitializer {
 1. The Funtions are as follows:
 ```java
 ToolFuntionRegistry.creatingShearFunction(...)
-ToolFuntionRegistry.creatingAxeFunction(...)
 ToolFuntionRegistry.creatingSwordFunction(...)
 ToolFuntionRegistry.creatingShovellingFunction(...)
 ToolFuntionRegistry.creatingTillingFunction(...) // Hoe Usage
@@ -22,7 +21,6 @@ ToolFuntionRegistry.creatingTillingFunction(...) // Hoe Usage
 2. State Modifications: 
 ```java
 ToolFuntionRegistry.creatingShearStateModification(...)
-ToolFuntionRegistry.creatingAxeStateModification(...)
 ToolFuntionRegistry.creatingSwordStateModification(...)
 ToolFuntionRegistry.creatingShovellingStateModification(...)
 ToolFuntionRegistry.creatingTillingStateModification(...) // Hoe Usage
