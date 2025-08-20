@@ -25,3 +25,30 @@ ToolFuntionRegistry.creatingSwordStateModification(...)
 ToolFuntionRegistry.creatingShovellingStateModification(...)
 ToolFuntionRegistry.creatingTillingStateModification(...) // Hoe Usage
 ```
+
+**Giving a tool custom funtions:**
+* Current functions:
+```java
+harvestFunction(context);
+tillFunction(context);
+shearFunction(context);
+shovelFuntion()context;
+```
+1. Step One: Import the ToolFunction interface:
+```java
+public class ExampleToolItem extends Item implements ToolFunction{
+    public ExampleToolItem (Settings settings) {
+        super(settings);
+    }
+
+    @Override
+    public ActionResult useOnBlock(ItemUsageContext context) {
+        if(...) { //use checkCrop for harvestFunction and canTill for tillFunction
+           {the wanted function}
+           return ActionResult.SUCCESS;
+        }
+        return super.useOnBlock(context);
+    }
+
+}
+```
