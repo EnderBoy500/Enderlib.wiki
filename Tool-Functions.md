@@ -40,6 +40,10 @@ public class ExampleToolItem extends Item implements ToolFunction{
     public ExampleToolItem (Settings settings) {
         super(settings);
     }
+}
+```
+2. Step Two: Add the following in your item class
+```java
 
     @Override
     public ActionResult useOnBlock(ItemUsageContext context) {
@@ -49,6 +53,4 @@ public class ExampleToolItem extends Item implements ToolFunction{
         }
         return super.useOnBlock(context);
     }
-
-}
 ```
