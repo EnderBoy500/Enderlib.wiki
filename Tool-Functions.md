@@ -32,7 +32,7 @@ ToolFuntionRegistry.creatingTillingStateModification(...) // Hoe Usage
 harvestFunction(context);
 tillFunction(context);
 shearFunction(context);
-shovelFuntion()context;
+shovelFuntion(context);
 ```
 1. Step One: Import the ToolFunction interface:
 ```java
