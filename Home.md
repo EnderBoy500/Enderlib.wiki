@@ -9,7 +9,7 @@ maven { url = "https://api.modrinth.com/maven" }
 
 In dependencies add:
 ```gradle
-modImplementation("maven.modrinth:enderlib:${enderlib}"
+modImplementation "maven.modrinth:enderlib:${enderlib}"
 ```
 
 ${enderlib} is the version of the mod that would be specified in the _gradle.properties_
