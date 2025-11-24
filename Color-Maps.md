@@ -1,4 +1,4 @@
-In your onInitializer()
+In your onInitializer() method:
 
 ```Java
 ColorMapHelper.assignBlockColor(ExampleBlocks.EXAMPLE, {TINT});
