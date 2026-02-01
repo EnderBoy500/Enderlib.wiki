@@ -25,7 +25,7 @@ enderlib={the wanted version from Modrinth}
 ***
 
 Step Three:
-In _fabric.mod.json_ under depends add: 
+In _fabric.mod.json_ under _depends_ add: 
 ```json
 "enderlib": "~{The Version In gradle.properties}"
 ```
