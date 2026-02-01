@@ -1,4 +1,4 @@
-In your onInitializer() method:
+In your mod's onInitializeClient() method:
 
 ```Java
 ColorMapHelper.assignBlockColor(ExampleBlocks.EXAMPLE, {TINT});
