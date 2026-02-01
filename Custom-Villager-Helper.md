@@ -42,4 +42,11 @@ You can also specify the trader level using a number instead.
     VillagerHelper.createVillagerTrade(ModVillager.EXAMPLE_PROFESSION, 1, ModItems.EXAMPLE_ITEM, 1, ModItems.EXAMPLE_ITEM_2, 10, 4, 7, 0.1f);
 ...
 ```
+To create a wandering trader trade. Put in your mod initializer:
+```java
+...
+    VillagerHelper.createWanderingTraderTrade(Identifier.of(Example.MOD_ID, "example_item_to_example_item_2"), 1, ModItems.EXAMPLE_ITEM, 1, ModItems.EXAMPLE_ITEM_2, 10, 4, 7, 0.1f);
+...
+```
+
 You can set the values, items, and trader level to what you prefer
