@@ -37,6 +37,9 @@ createAllDyingRecipes(...);
 createAllUniversalDyingRecipes(...);
 ```
 
+***
+
+
 * Model Helper
 
 In your mod's Model Provider extend ModelProviderHelper instead of FabricModelProvider to gain access to the following helpers:
