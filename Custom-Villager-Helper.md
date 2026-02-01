@@ -49,4 +49,4 @@ To create a wandering trader trade. Put in your mod initializer:
 ...
 ```
 
-You can set the values, items, and trader level to what you prefer
+You set the values, items, and trader level to what you prefer
