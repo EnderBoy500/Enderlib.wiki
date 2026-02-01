@@ -38,12 +38,12 @@ public class ExampleWeapon extends Item implements CustomAttackSoundEffect {
 }
 ```
 
-2. Implement The Method **playSoundEffect** and fill the following
+2. Implement The Method **attackSound** and fill the following
 
 ```java
 ...
     @Override
-    public void playSoundEffect(PlayerEntity playerEntity) {
-        playerEntity.playSound(ExampleModSoundEvents.EXAMPLE_SOUND, 10, 1);
+    public SoundEvent attackSound(PlayerEntity playerEntity) {
+        return ExampleModSoundEvents.EXAMPLE_SOUND;
     }
 ...
