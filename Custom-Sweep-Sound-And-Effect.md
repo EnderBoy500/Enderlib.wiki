@@ -7,18 +7,13 @@ public class ExampleWeapon extends Item implements CustomSweepingEffect {
 }
 ```
 
-2. Implement The Method **spawnHitParticles** and fill the following
+2. Implement The Method **sweepParticles** and fill the following
 
 ```java
 ...
     @Override
-    public void spawnHitParticles(PlayerEntity playerEntity) {
-        double d = -MathHelper.sin(playerEntity.getYaw() * ((float) Math.PI / 180));
-        double e = MathHelper.cos(playerEntity.getYaw() * ((float) Math.PI / 180));
-        if (playerEntity.getWorld() instanceof ServerWorld) {
-            ((ServerWorld) playerEntity.getWorld()).spawnParticles(ExampleModParticleTypes.EXAMPLE_SWEEP, playerEntity.getX() + d, playerEntity.getBodyY(0.5f), playerEntity.getZ() + e, 0,
-                    d, 0, e, 0);
-        }
+    public void sweepParticles() {
+        return ExampleModParticleType.EXAMPLE_SWEEP;
     }
 ...
 ```
