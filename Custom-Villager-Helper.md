@@ -22,3 +22,24 @@ Then, register the profession and its key:
     public static final VillagerProfession EXAMPLE_PROFESSION = VillagerHelper.registerProfession("example_profession", EXAMPLE_POI_KEY, "villager.example.example_profession", ModSoundEvents.VILLAGER_WORK_EXAMPLE);
 ...
 ```
+
+
+***
+
+* Trades
+
+To create a trade. Put in your mod initializer:
+```java
+...
+    VillagerHelper.createVillagerTrade(ModVillager.EXAMPLE_PROFESSION, VillagerHelper.TraderLevel.NOVICE, ModItems.EXAMPLE_ITEM, 1, ModItems.EXAMPLE_ITEM_2, 10, 4, 7, 0.1f);
+...
+```
+You can also specify the trader level using a number instead.
+
+1: Novice, 2: Apprentice, 3: Journeyman, 4: Expert, 5: Master
+```java
+...
+    VillagerHelper.createVillagerTrade(ModVillager.EXAMPLE_PROFESSION, 1, ModItems.EXAMPLE_ITEM, 1, ModItems.EXAMPLE_ITEM_2, 10, 4, 7, 0.1f);
+...
+```
+You can set the values, items, and trader level to what you prefer
