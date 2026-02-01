@@ -12,7 +12,7 @@ public class ExampleWeapon extends Item implements CustomSweepingEffect {
 ```java
 ...
     @Override
-    public void sweepParticles() {
+    public ParticleEffect sweepParticles() {
         return ExampleModParticleType.EXAMPLE_SWEEP;
     }
 ...
